@@ -1,0 +1,13 @@
+{
+   "description": "",
+   "owner": {
+      "github_username": "tk5280",
+      "email": "tk5280@163.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "oocc.pages.dev"
+      }
+   ]
+}
